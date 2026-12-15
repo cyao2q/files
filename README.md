@@ -2,6 +2,8 @@
 
 <https://github.com/o0HalfLife0o/TVBoxOSC/releases>
 
+## [我在用 TRAE AI 编程工具，搞定各类任务，通过我的分享链接注册并登录桌面端，新用户可获得 2,000 积分！](https://www.trae.cn/events/code-fission/S8VF5WC2YFEZ?utm_source=copy_link&utm_medium=code_fission)
+
 ## [支付宝捐赠](alipayqr://platformapi/startapp?saId=10000007&qrcode=https%3A%2F%2Fqr.alipay.com%2Ffkx196307iezhvjarhfygd4)
 
 ## 求捐赠 微信公众号 不会唱歌的鱼妖
